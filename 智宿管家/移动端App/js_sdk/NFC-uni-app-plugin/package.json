@@ -1,0 +1,22 @@
+{
+    "id": "NFC-uni-app-plugin",
+    "name": "NFC-uni-app-plugin",
+    "displayName": "NFC-uni-app-plugin",
+    "version": "1.0.0",
+    "description": "NFC 数据读写插件",
+    "keywords": [
+        "NFC",
+        "nfc"
+    ],
+    "dcloudext": {
+        "type": "js_sdk",
+        "sale": {
+            "regular": {
+                "price": "0.00"
+            },
+            "sourcecode": {
+                "price": "0.00"
+            }
+        }
+    }
+}

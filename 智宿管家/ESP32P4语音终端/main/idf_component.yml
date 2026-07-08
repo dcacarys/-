@@ -1,0 +1,28 @@
+## IDF Component Manager Manifest File
+dependencies:
+  idf:
+    version: ">=5.5.4"
+  espressif/esp_wifi_remote:
+    version: "0.14.*"
+    
+  espressif/esp_hosted:
+    version: "2.12.*"
+
+  espressif/esp-brookesia:
+    version: "0.4.*"
+
+  espressif/esp_lvgl_adapter:
+    version: "0.3.*"
+    public: true
+
+  espressif/esp-sr:
+    version: "*"
+
+  78/esp-ml307:
+    path: ../xiaozhi_dev/managed_components/78__esp-ml307
+
+  78/esp-opus:
+    path: ../xiaozhi_dev/managed_components/78__esp-opus
+
+  78/esp-opus-encoder:
+    path: ../xiaozhi_dev/managed_components/78__esp-opus-encoder

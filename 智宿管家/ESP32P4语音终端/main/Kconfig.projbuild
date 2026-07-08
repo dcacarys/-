@@ -1,0 +1,32 @@
+menu "Example Configurations"
+    config EXAMPLE_ENABLE_SD_CARD
+        bool "Enable SD Card"
+        default n
+        help
+            Enabling this option will initialize the SD card, so the SD card needs to be inserted into the slot. Additionally, if using the Video Player example, an MJPEG format video must be saved on the SD card.
+endmenu
+
+menu "ESP-SR Configuration"
+    config ENABLE_ESP_SR
+        bool "Enable ESP Speech Recognition"
+        default y
+        help
+            Enable local wake word and command recognition using ESP-SR.
+            Requires: espressif/esp-sr component, model partition in flash.
+
+    config SR_WAKE_WORD_TIMEOUT_MS
+        int "Command listening timeout after wake word (ms)"
+        default 15000
+        range 1000 30000
+        help
+            When wake word is detected, MultiNet listens for commands.
+            Each recognized command resets this timeout. If no command is
+            recognized within this timeout, returns to IDLE.
+
+    config SR_VAD_THRESHOLD
+        int "VAD speech threshold (0-100)"
+        default 20
+        range 0 100
+        help
+            Lower = more sensitive. Default 20.
+endmenu
